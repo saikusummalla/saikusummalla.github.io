@@ -1,0 +1,35 @@
+name: Back up original photos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/originals.yml']
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Copy the originals
+        run: python tools/save_originals.py "$RUNNER_TEMP/originals"
+      - name: Save them on the originals branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth 1 origin originals; then
+            git checkout -f -B originals FETCH_HEAD
+          else
+            git checkout --orphan originals
+            git rm -rfq .
+          fi
+          rm -rf tools
+          for item in "$RUNNER_TEMP"/originals/*; do
+            cp -r "$item" .
+            git add "$(basename "$item")"
+            git diff --cached --quiet || (git commit -qm "Add $(basename "$item")" && git push origin originals)
+          done
