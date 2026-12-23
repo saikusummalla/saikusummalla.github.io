@@ -5,6 +5,13 @@
    686
   ]
  },
+ "journeys-02": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
  "meridian-00": {
   "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
   "widths": [
@@ -48,6 +55,107 @@
    800,
    1500,
    2400
+  ]
+ },
+ "journeys-01": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-03": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-04": {
+  "id": "uploaded",
+  "widths": [
+   794
+  ]
+ },
+ "journeys-05": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-06": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-07": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-08": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-09": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-10": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-11": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-12": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-13": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-14": {
+  "id": "uploaded",
+  "widths": [
+   941
+  ]
+ },
+ "meridian-hem": {
+  "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
+  "crop": [
+   0.335,
+   0.5,
+   0.515,
+   0.9
+  ],
+  "widths": [
+   539
   ]
  },
  "meridian-01": {
@@ -754,16 +862,16 @@
    2400
   ]
  },
- "meridian-hem": {
-  "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
+ "journeys-cloth": {
+  "id": "uploaded",
   "crop": [
-   0.335,
-   0.5,
-   0.515,
-   0.9
+   0.24,
+   0.4,
+   0.76,
+   0.8
   ],
   "widths": [
-   539
+   637
   ]
  },
  "postcards-07": {
