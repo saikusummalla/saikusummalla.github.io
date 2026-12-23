@@ -1,0 +1,769 @@
+{
+ "meridian-00": {
+  "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "portrait": {
+  "id": "a40579_e77222aa90b249ed849177e083c6857b~mv2.png",
+  "widths": [
+   686
+  ]
+ },
+ "meridian-hem": {
+  "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
+  "crop": [
+   0.335,
+   0.5,
+   0.515,
+   0.9
+  ],
+  "widths": [
+   539
+  ]
+ },
+ "islaa-00": {
+  "id": "a40579_23e8bafc230b4ee48a36087d4eac1a65~mv2.jpeg",
+  "widths": [
+   800,
+   960
+  ]
+ },
+ "islaa-cloth": {
+  "id": "a40579_6801f268c94540afab846a471f6090e2~mv2.webp",
+  "crop": [
+   0.29,
+   0.34,
+   0.69,
+   0.76
+  ],
+  "widths": [
+   480
+  ]
+ },
+ "rosa-04": {
+  "id": "a40579_362644ff2f63420c8a2250caa9dc9cdf~mv2.webp",
+  "widths": [
+   900
+  ]
+ },
+ "rosa-cloth": {
+  "id": "a40579_362644ff2f63420c8a2250caa9dc9cdf~mv2.webp",
+  "crop": [
+   0.28,
+   0.55,
+   0.78,
+   0.98
+  ],
+  "widths": [
+   450
+  ]
+ },
+ "iris-02": {
+  "id": "a40579_3a186916bace41a1a5801550d8cddd93~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-cloth": {
+  "id": "a40579_3a186916bace41a1a5801550d8cddd93~mv2.jpg",
+  "crop": [
+   0.36,
+   0.36,
+   0.76,
+   0.72
+  ],
+  "widths": [
+   800,
+   1092
+  ]
+ },
+ "postcards-02": {
+  "id": "a40579_f6f0c9acc6e549ae96aa143e23a657be~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-cloth": {
+  "id": "a40579_75c18179dd4946aaadd1fe264a519ae7~mv2.jpg",
+  "crop": [
+   0.55,
+   0.27,
+   0.87,
+   0.96
+  ],
+  "widths": [
+   800,
+   1138
+  ]
+ },
+ "blues-01": {
+  "id": "a40579_6e09d9666d1943899ca698dc12f46102~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-cloth": {
+  "id": "a40579_27d9b0b1bc534e4b9d0e702cc3cf3718~mv2.jpg",
+  "crop": [
+   0.38,
+   0.42,
+   1,
+   1
+  ],
+  "widths": [
+   800,
+   1240
+  ]
+ },
+ "meridian-01": {
+  "id": "a40579_4c3a084dbbfd490790ac8d6af42f9f45~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-09": {
+  "id": "a40579_46b99e44f6ce4fb6b00ae2d773df49ff~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-10": {
+  "id": "a40579_78bbbe2fdd374e98a8e8e96c819b85e8~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-11": {
+  "id": "a40579_5638c33a67144dc3ae518321c9f151e0~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-13": {
+  "id": "a40579_b0a642cf87eb46779dd67ad2ab7633af~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-15": {
+  "id": "a40579_fe80bde4e47547f2922f3e3e558981f6~mv2.webp",
+  "widths": [
+   800,
+   1686
+  ]
+ },
+ "meridian-16": {
+  "id": "a40579_15abb35a8e044baba3665631c7045e6b~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-17": {
+  "id": "a40579_cd7f36ea0abd4d42b9eb8710c84f1beb~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-18": {
+  "id": "a40579_5607b81a0e494757b886065798cb1cca~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-20": {
+  "id": "a40579_7bc9480fabf549f78e6353010f683548~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-21": {
+  "id": "a40579_33471ea5422e4758a15e28acc9b404e9~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-22": {
+  "id": "a40579_e352148bcfae4ee69d2a805e843cdfa2~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-23": {
+  "id": "a40579_6b17fc186597438ebcf3acbbe9ac9bc8~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-24": {
+  "id": "a40579_dcc9465ef3424189883c925c7fe76e0b~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-25": {
+  "id": "a40579_b2f7348857d74717ba6d2b3c776d43c8~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-26": {
+  "id": "a40579_bf1c83af43a14faca78ef43ceecf802b~mv2.webp",
+  "widths": [
+   800,
+   1686
+  ]
+ },
+ "meridian-27": {
+  "id": "a40579_d5329db6ba9540af82bb3d2e1ee196a9~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-28": {
+  "id": "a40579_50f673907fd54562a85055391b9a8b43~mv2.webp",
+  "widths": [
+   800,
+   1748
+  ]
+ },
+ "meridian-30": {
+  "id": "a40579_aa771a480e7a444db58d6c53d8c90816~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-31": {
+  "id": "a40579_5696b43f20a147b1b3aa3001b93aaad7~mv2.webp",
+  "widths": [
+   800,
+   1686
+  ]
+ },
+ "meridian-05": {
+  "id": "a40579_7012b8364e7146449fa6d7ece6ec83be~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-02": {
+  "id": "a40579_a8fc07def70c401192c92724e69855ac~mv2.jpg",
+  "widths": [
+   800,
+   1131
+  ]
+ },
+ "meridian-07": {
+  "id": "a40579_3a04121a7e4446cbb1006f5b13086412~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-14": {
+  "id": "a40579_155b2b8611e743ba995831bf7a7fe62d~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-04": {
+  "id": "a40579_0c8c0c0de50f43d8a15994c6e5981cb3~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-06": {
+  "id": "a40579_7ad757d30b1a4d6bb340a500a6af38a9~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-08": {
+  "id": "a40579_23eeb2fe9ecc432684e69a1a4aa94408~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-03": {
+  "id": "a40579_1c2b10b887b94c729bac2ca655ad9e33~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "meridian-19": {
+  "id": "a40579_d1399907b4994a15bf6e2edd113ae988~mv2.webp",
+  "widths": [
+   800,
+   1686
+  ]
+ },
+ "meridian-29": {
+  "id": "a40579_aefc473d79b94a599213182539ddc2db~mv2.webp",
+  "widths": [
+   800,
+   1748
+  ]
+ },
+ "meridian-12": {
+  "id": "a40579_45c59add357446649dba39ac95982141~mv2.webp",
+  "widths": [
+   800,
+   1334
+  ]
+ },
+ "islaa-02": {
+  "id": "a40579_f9deb55d8ae24330b288f944df132b0c~mv2.webp",
+  "widths": [
+   851
+  ]
+ },
+ "islaa-06": {
+  "id": "a40579_225fd143b2874ce1a596b699e81dda5c~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-09": {
+  "id": "a40579_dfda75e8a59545cb86c0d8871c7f8aca~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-11": {
+  "id": "a40579_16cf51dff4374d5d97a9cad07c183154~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-12": {
+  "id": "a40579_797c9c707b2543cfaff74b5fa089caaf~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-05": {
+  "id": "a40579_9dabc6dc152541679be06dfcc459e8b9~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-03": {
+  "id": "a40579_81f064b20dde4115b80a3361eee919d3~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-01": {
+  "id": "a40579_6801f268c94540afab846a471f6090e2~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-07": {
+  "id": "a40579_551787f71d644d79966c48679ae2fc82~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-04": {
+  "id": "a40579_19ab48e0891044358ebae86f1d1d9d09~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-08": {
+  "id": "a40579_58d56183e73644a9aa0efbbf4e78e301~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "islaa-10": {
+  "id": "a40579_e0d14a64e6fb402cb43dc1a1ae5895ee~mv2.webp",
+  "widths": [
+   800,
+   1200
+  ]
+ },
+ "rosa-03": {
+  "id": "a40579_bdb03e3798304006ac5157cb787f0b55~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-07": {
+  "id": "a40579_7aa67fb8aa864054914df582f4ca37e2~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-09": {
+  "id": "a40579_4dd91dad995f4b3585cd071767b8f025~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-12": {
+  "id": "a40579_ee76295757a74cabb37c7e629021c39b~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-13": {
+  "id": "a40579_625654b5d29d407893c2f15fbe2279f7~mv2.png",
+  "widths": [
+   800,
+   978
+  ]
+ },
+ "rosa-01": {
+  "id": "a40579_5006fc42d605466f9355c4c14d0cd79a~mv2.jpg",
+  "widths": [
+   800,
+   1388
+  ]
+ },
+ "rosa-08": {
+  "id": "a40579_21fffd747d8d4165a78f990c60c67256~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-06": {
+  "id": "a40579_adbe977581924c8b9c9ac3daee74a329~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-05": {
+  "id": "a40579_4eed339c879e4bbebae9842cfec456c5~mv2.png",
+  "widths": [
+   800,
+   1296
+  ]
+ },
+ "rosa-02": {
+  "id": "a40579_5f7dfd25829647909515a6ad0348a8c6~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-11": {
+  "id": "a40579_4996c8ae67564b018d625746da8cd1c0~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "rosa-10": {
+  "id": "a40579_fd1799e7c01b4f7d8c2ee7a81d763d5d~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-06": {
+  "id": "a40579_aae8cfede4b0475bae7163819570f8e2~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-01": {
+  "id": "a40579_cfbcd4b424854e189a1b8e63f9c032e5~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-07": {
+  "id": "a40579_af683bedfbbd473da36bdb8487a120a5~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-05": {
+  "id": "a40579_b5b44fa11dde4dd3bcb68e73d58a27af~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-10": {
+  "id": "a40579_7631fd089a994f3ba338a19eb7ed8259~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-08": {
+  "id": "a40579_c62669a61f6c496c9c2c169854a44dde~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-09": {
+  "id": "a40579_03a910e20cd144bab81c9b546f70180d~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-03": {
+  "id": "a40579_71ffb14f44bb484ea76be5ff2b58ed1b~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "iris-04": {
+  "id": "a40579_ecf837390e5e49d8b5d8e057b0a996dd~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-00": {
+  "id": "a40579_c10854e44d594b1c9bbcac156b1071d6~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2000
+  ]
+ },
+ "postcards-10": {
+  "id": "a40579_201381b2ebec428e82414752c6ffa317~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-11": {
+  "id": "a40579_b5d057f4da1d41cfbed5deb8291c1e08~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-13": {
+  "id": "a40579_55db596b3e8c49079d009a11a81de398~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-15": {
+  "id": "a40579_dda7c4a032f94e43aa14d450c71184f9~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-14": {
+  "id": "a40579_4b77cf221a2b4637bf04c2522b5d9f5b~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-04": {
+  "id": "a40579_75c18179dd4946aaadd1fe264a519ae7~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-05": {
+  "id": "a40579_fc8a185c12bc464396fb3e7f0431b841~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-03": {
+  "id": "a40579_0d3dc44e4ca74655ae369955774f123c~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-01": {
+  "id": "a40579_98286b7837df48acb73e8be68e1a547b~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-07": {
+  "id": "a40579_22f05780e1254e5fa07d456a7204f6b2~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "postcards-06": {
+  "id": "a40579_5542d7928dd44317938b6b69ab9b70a6~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-02": {
+  "id": "a40579_cb0874b753ab4b2ea5b01de3ef3caead~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-09": {
+  "id": "a40579_989ba6ee7d9b438a8e63f0af30b207dd~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-10": {
+  "id": "a40579_c90d17839f2541cf84f06a84efa3b74e~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-11": {
+  "id": "a40579_dc0baea4c10d457db7e40ccc0bf2c9c0~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-03": {
+  "id": "a40579_fb0422f1e0ba4d0bbc6f01b0276bfd85~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-08": {
+  "id": "a40579_bc1a3b33073d4842a1b63640799a878c~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-04": {
+  "id": "a40579_81ca32ce18b549f5ad3195d4c9130637~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-05": {
+  "id": "a40579_39622880ef6b4349821b33ac383728ec~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-07": {
+  "id": "a40579_3621d2654f5c4c5096be726ce855b488~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "blues-06": {
+  "id": "a40579_c41dedc433ea49d194ffe1f9a69898c6~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ }
+}
