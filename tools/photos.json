@@ -1,4 +1,10 @@
 {
+ "portrait": {
+  "id": "a40579_e77222aa90b249ed849177e083c6857b~mv2.png",
+  "widths": [
+   686
+  ]
+ },
  "meridian-00": {
   "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
   "widths": [
@@ -42,12 +48,6 @@
    800,
    1500,
    2400
-  ]
- },
- "portrait": {
-  "id": "a40579_e77222aa90b249ed849177e083c6857b~mv2.png",
-  "widths": [
-   686
   ]
  },
  "meridian-01": {
