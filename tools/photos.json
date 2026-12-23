@@ -5,6 +5,13 @@
    686
   ]
  },
+ "moods-03": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
  "journeys-02": {
   "id": "uploaded",
   "widths": [
@@ -57,6 +64,118 @@
    2400
   ]
  },
+ "moods-01": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-02": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-04": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-05": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-06": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-07": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-08": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-09": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-10": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-11": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-12": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-13": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-14": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-15": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "moods-16": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
+ "journeys-10": {
+  "id": "uploaded",
+  "widths": [
+   800,
+   1225
+  ]
+ },
  "journeys-01": {
   "id": "uploaded",
   "widths": [
@@ -106,13 +225,6 @@
   ]
  },
  "journeys-09": {
-  "id": "uploaded",
-  "widths": [
-   800,
-   1225
-  ]
- },
- "journeys-10": {
   "id": "uploaded",
   "widths": [
    800,
@@ -860,6 +972,18 @@
    800,
    1500,
    2400
+  ]
+ },
+ "moods-cloth": {
+  "id": "uploaded",
+  "crop": [
+   0.27,
+   0.35,
+   0.73,
+   0.7
+  ],
+  "widths": [
+   563
   ]
  },
  "journeys-cloth": {
