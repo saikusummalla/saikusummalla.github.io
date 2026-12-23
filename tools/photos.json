@@ -7,24 +7,6 @@
    2400
   ]
  },
- "portrait": {
-  "id": "a40579_e77222aa90b249ed849177e083c6857b~mv2.png",
-  "widths": [
-   686
-  ]
- },
- "meridian-hem": {
-  "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
-  "crop": [
-   0.335,
-   0.5,
-   0.515,
-   0.9
-  ],
-  "widths": [
-   539
-  ]
- },
  "islaa-00": {
   "id": "a40579_23e8bafc230b4ee48a36087d4eac1a65~mv2.jpeg",
   "widths": [
@@ -32,34 +14,10 @@
    960
   ]
  },
- "islaa-cloth": {
-  "id": "a40579_6801f268c94540afab846a471f6090e2~mv2.webp",
-  "crop": [
-   0.29,
-   0.34,
-   0.69,
-   0.76
-  ],
-  "widths": [
-   480
-  ]
- },
  "rosa-04": {
   "id": "a40579_362644ff2f63420c8a2250caa9dc9cdf~mv2.webp",
   "widths": [
    900
-  ]
- },
- "rosa-cloth": {
-  "id": "a40579_362644ff2f63420c8a2250caa9dc9cdf~mv2.webp",
-  "crop": [
-   0.28,
-   0.55,
-   0.78,
-   0.98
-  ],
-  "widths": [
-   450
   ]
  },
  "iris-02": {
@@ -70,38 +28,12 @@
    2400
   ]
  },
- "iris-cloth": {
-  "id": "a40579_3a186916bace41a1a5801550d8cddd93~mv2.jpg",
-  "crop": [
-   0.36,
-   0.36,
-   0.76,
-   0.72
-  ],
-  "widths": [
-   800,
-   1092
-  ]
- },
  "postcards-02": {
   "id": "a40579_f6f0c9acc6e549ae96aa143e23a657be~mv2.jpg",
   "widths": [
    800,
    1500,
    2400
-  ]
- },
- "postcards-cloth": {
-  "id": "a40579_75c18179dd4946aaadd1fe264a519ae7~mv2.jpg",
-  "crop": [
-   0.55,
-   0.27,
-   0.87,
-   0.96
-  ],
-  "widths": [
-   800,
-   1138
   ]
  },
  "blues-01": {
@@ -112,17 +44,10 @@
    2400
   ]
  },
- "blues-cloth": {
-  "id": "a40579_27d9b0b1bc534e4b9d0e702cc3cf3718~mv2.jpg",
-  "crop": [
-   0.38,
-   0.42,
-   1,
-   1
-  ],
+ "portrait": {
+  "id": "a40579_e77222aa90b249ed849177e083c6857b~mv2.png",
   "widths": [
-   800,
-   1240
+   686
   ]
  },
  "meridian-01": {
@@ -342,6 +267,18 @@
    1334
   ]
  },
+ "islaa-cloth": {
+  "id": "a40579_6801f268c94540afab846a471f6090e2~mv2.webp",
+  "crop": [
+   0.29,
+   0.34,
+   0.69,
+   0.76
+  ],
+  "widths": [
+   480
+  ]
+ },
  "islaa-02": {
   "id": "a40579_f9deb55d8ae24330b288f944df132b0c~mv2.webp",
   "widths": [
@@ -423,6 +360,18 @@
   "widths": [
    800,
    1200
+  ]
+ },
+ "rosa-cloth": {
+  "id": "a40579_362644ff2f63420c8a2250caa9dc9cdf~mv2.webp",
+  "crop": [
+   0.28,
+   0.55,
+   0.78,
+   0.98
+  ],
+  "widths": [
+   450
   ]
  },
  "rosa-03": {
@@ -518,6 +467,19 @@
    2400
   ]
  },
+ "iris-cloth": {
+  "id": "a40579_3a186916bace41a1a5801550d8cddd93~mv2.jpg",
+  "crop": [
+   0.36,
+   0.36,
+   0.76,
+   0.72
+  ],
+  "widths": [
+   800,
+   1092
+  ]
+ },
  "iris-06": {
   "id": "a40579_aae8cfede4b0475bae7163819570f8e2~mv2.jpg",
   "widths": [
@@ -588,6 +550,19 @@
    800,
    1500,
    2400
+  ]
+ },
+ "postcards-cloth": {
+  "id": "a40579_75c18179dd4946aaadd1fe264a519ae7~mv2.jpg",
+  "crop": [
+   0.55,
+   0.27,
+   0.87,
+   0.96
+  ],
+  "widths": [
+   800,
+   1138
   ]
  },
  "postcards-00": {
@@ -670,8 +645,8 @@
    2400
   ]
  },
- "postcards-07": {
-  "id": "a40579_22f05780e1254e5fa07d456a7204f6b2~mv2.jpg",
+ "postcards-08": {
+  "id": "a40579_2d60b214fde2432e94dba69f916d6ce3~mv2.jpg",
   "widths": [
    800,
    1500,
@@ -684,6 +659,19 @@
    800,
    1500,
    2400
+  ]
+ },
+ "blues-cloth": {
+  "id": "a40579_27d9b0b1bc534e4b9d0e702cc3cf3718~mv2.jpg",
+  "crop": [
+   0.38,
+   0.42,
+   1,
+   1
+  ],
+  "widths": [
+   800,
+   1240
   ]
  },
  "blues-02": {
@@ -760,6 +748,26 @@
  },
  "blues-06": {
   "id": "a40579_c41dedc433ea49d194ffe1f9a69898c6~mv2.jpg",
+  "widths": [
+   800,
+   1500,
+   2400
+  ]
+ },
+ "meridian-hem": {
+  "id": "a40579_de5a966ef40d45b080f8f0e909488a5e~mv2.jpg",
+  "crop": [
+   0.335,
+   0.5,
+   0.515,
+   0.9
+  ],
+  "widths": [
+   539
+  ]
+ },
+ "postcards-07": {
+  "id": "a40579_22f05780e1254e5fa07d456a7204f6b2~mv2.jpg",
   "widths": [
    800,
    1500,
