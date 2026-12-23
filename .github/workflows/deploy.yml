@@ -24,12 +24,14 @@ jobs:
       - run: pip install pillow
       - name: Make web-size photos
         run: python tools/build_photos.py
-      - name: Keep new photos in the repository
+      - name: Make the portfolio PDF
+        run: python tools/build_pdf.py
+      - name: Keep new photos and PDF in the repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/photos
-          git diff --cached --quiet || (git commit -m "Add web-size photos" && git push)
+          git add site tools
+          git diff --cached --quiet || (git commit -m "Add photos and portfolio PDF" && git push)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
