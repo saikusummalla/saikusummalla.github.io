@@ -1,12 +1,3 @@
-// Homepage header turns solid once the first photo scrolls away.
-{
-  const head = document.querySelector('.home .head');
-  if (head) {
-    const set = () => head.classList.toggle('solid', scrollY > innerHeight - 90);
-    addEventListener('scroll', set, { passive: true });
-    set();
-  }
-}
 // Photo viewer: click a photo to enlarge it. Arrow keys move, Escape closes.
 {
   const all = [...document.querySelectorAll('.z')];
